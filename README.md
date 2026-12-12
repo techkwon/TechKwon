@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><img src="./assets/hero-light.svg" alt="TechKwon · VIBE CODING TEACHER · AI FOR EVERYONE · 교사들의 AI 문제를 해결하는 테크권 · 누구나 쉽게, 인공지능 민주화 · Vibe coding with Gemini, GPT, Claude, Grok, Muse" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><img src="./assets/hero-light.svg" alt="TechKwon · VIBE CODING TEACHER · AI FOR EVERYONE · 교사들의 AI 문제를 해결하는 테크권 · 누구나 쉽게, 인공지능 민주화 · GEG 의정부 리더 · Vibe coding with Gemini, GPT, Claude, Grok, Muse" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" /><img src="./assets/terminal-light.svg" alt="$ cat mission.txt → 학생들에게 더 나은 배움을 제공하기 위해 기술을 탐구하고, 배운 것을 교육 현장에 적용하기 위해 끊임없이 고민하는 교사입니다. · 교육과 기술의 연결고리를 만들어갑니다." width="100%" /></picture>
 

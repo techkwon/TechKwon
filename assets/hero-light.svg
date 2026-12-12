@@ -35,6 +35,7 @@
     <g fill="none" stroke="url(#gv)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M666 175 L688 165 L710 175 L688 185 Z" fill="url(#gv)" fill-opacity=".25"/><path d="M675 180 v9 q13 7 26 0 v-9"/><path d="M706 177 v12"/></g><circle cx="706" cy="191" r="2.6" fill="url(#gv)"/>
     <g class="orb"><g transform="translate(688.0,74.0)"><g class="ctr"><rect x="-41.8" y="-15" width="83.5" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-26.8" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Gemini</text></g></g><g transform="translate(788.8,147.2)"><g class="ctr"><rect x="-32.9" y="-15" width="65.9" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-17.9" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">GPT</text></g></g><g transform="translate(750.3,265.8)"><g class="ctr"><rect x="-41.9" y="-15" width="83.7" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-26.9" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Claude</text></g></g><g transform="translate(625.7,265.8)"><g class="ctr"><rect x="-34.6" y="-15" width="69.2" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-19.6" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Grok</text></g></g><g transform="translate(587.2,147.2)"><g class="ctr"><rect x="-37.1" y="-15" width="74.2" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-22.1" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Muse</text></g></g></g>
   </g>
+  <g id="leftcol" transform="translate(0,-26)">
   <g class="up" style="animation-delay:.05s">
     <circle cx="60" cy="86" r="4" fill="url(#gv)"/>
     <text class="m" x="74" y="90.5" font-size="13" font-weight="700" letter-spacing="1.2" fill="#57606A">VIBE CODING TEACHER · AI FOR EVERYONE</text>
@@ -49,6 +50,8 @@
   <g class="up" style="animation-delay:.8s">
     <rect x="56" y="266" width="4" height="30" rx="2" fill="url(#gv)"/>
     <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화</text>
+  </g>
+        <g id="geg" class="up" style="animation-delay:1s"><rect x="56" y="312" width="132.0" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="71" cy="327" r="3" fill="url(#gv)"/><text class="s" x="81" y="331.6" font-size="13" font-weight="700" fill="#1F2328">GEG 의정부 리더</text></g>
   </g>
 </g>
 <rect x=".5" y=".5" width="878" height="359" rx="15.5" fill="none" stroke="#D0D7DE" stroke-opacity="1"/>
