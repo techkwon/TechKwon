@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="68" viewBox="0 0 248 68" role="img" aria-label="Padlet">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs>
+<style>
+.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}
+.up{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+</style>
+<rect x=".5" y=".5" width="247" height="67" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="16" y="14" width="40" height="40" rx="10" fill="#7C5CFF" fill-opacity=".10"/>
+<rect x="23" y="21" width="26" height="26" rx="8" fill="none" stroke="#1F2328" stroke-width="2.2"/><path d="M32.5 41V27.5h4.5a3.8 3.8 0 0 1 0 7.6h-4.5" fill="none" stroke="#1F2328" stroke-width="2.2" stroke-linejoin="round"/>
+<text class="s" x="68" y="31" font-size="15" font-weight="800" letter-spacing="-.2" fill="#1F2328">Padlet</text>
+<text class="s" x="68" y="50" font-size="12" fill="#656D76">Certified Black Belt</text>
+</svg>
