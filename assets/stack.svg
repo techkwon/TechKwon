@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352">
+<style>.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.6,.5,1) both}@keyframes pop{from{opacity:0;transform:scale(.2) rotate(-8deg)}to{opacity:1;transform:none}}
+.fl{animation:fl 4s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-5px)}}</style>
+<defs><linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2140"/><stop offset="1" stop-color="#0d1020"/></linearGradient>
+<filter id="g" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<text x="24" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8b949e">LANGUAGES</text><line x1="24" x2="150" y1="90" y2="90" stroke="#79dafa" stroke-opacity=".3"/><g transform="translate(180,30)"><g class="pop" style="animation-delay:0.00s"><g class="fl" style="animation-delay:0.0s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#3178C6" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#3178C6"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#3178C6" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">TS</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">TypeScript</text></g></g></g><g transform="translate(380,30)"><g class="pop" style="animation-delay:0.12s"><g class="fl" style="animation-delay:-0.4s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#3776AB" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#3776AB"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#3776AB" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">PY</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Python</text></g></g></g><g transform="translate(580,30)"><g class="pop" style="animation-delay:0.24s"><g class="fl" style="animation-delay:-0.8s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#F7DF1E" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#F7DF1E"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#F7DF1E" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#111">JS</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">JavaScript</text></g></g></g><g transform="translate(780,30)"><g class="pop" style="animation-delay:0.36s"><g class="fl" style="animation-delay:-1.2s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#E34F26" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#E34F26"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#E34F26" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">H5</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">HTML5</text></g></g></g><g transform="translate(980,30)"><g class="pop" style="animation-delay:0.48s"><g class="fl" style="animation-delay:-1.6s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#1572B6" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#1572B6"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#1572B6" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">C3</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">CSS3</text></g></g></g><text x="24" y="182" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8b949e">PLATFORMS</text><line x1="24" x2="150" y1="194" y2="194" stroke="#79dafa" stroke-opacity=".3"/><g transform="translate(180,134)"><g class="pop" style="animation-delay:0.60s"><g class="fl" style="animation-delay:-2.0s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#4285F4" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#4285F4"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#4285F4" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">GS</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Apps Script</text></g></g></g><g transform="translate(380,134)"><g class="pop" style="animation-delay:0.72s"><g class="fl" style="animation-delay:-2.4s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#FF4B4B" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#FF4B4B"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#FF4B4B" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">ST</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Streamlit</text></g></g></g><g transform="translate(580,134)"><g class="pop" style="animation-delay:0.84s"><g class="fl" style="animation-delay:-2.8s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#FFCA28" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#FFCA28"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#FFCA28" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#111">FB</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Firebase</text></g></g></g><text x="24" y="286" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8b949e">TOOLS</text><line x1="24" x2="150" y1="298" y2="298" stroke="#79dafa" stroke-opacity=".3"/><g transform="translate(180,238)"><g class="pop" style="animation-delay:0.96s"><g class="fl" style="animation-delay:-3.2s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#F05032" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#F05032"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#F05032" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="13" font-weight="800" fill="#fff">GIT</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Git</text></g></g></g><g transform="translate(380,238)"><g class="pop" style="animation-delay:1.08s"><g class="fl" style="animation-delay:-3.6s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#007ACC" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#007ACC"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#007ACC" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">VS</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">VS Code</text></g></g></g><g transform="translate(580,238)"><g class="pop" style="animation-delay:1.20s"><g class="fl" style="animation-delay:-4.0s">
+<rect width="184" height="76" rx="16" fill="url(#tile)" stroke="#00C4CC" stroke-opacity=".65"/>
+<rect x="12" y="14" width="48" height="48" rx="12" fill="#00C4CC"/><rect x="12" y="14" width="48" height="48" rx="12" fill="#00C4CC" filter="url(#g)" opacity=".7"/>
+<text x="36" y="45" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="15" font-weight="800" fill="#fff">CV</text>
+<text x="74" y="44" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Canva</text></g></g></g></svg>
