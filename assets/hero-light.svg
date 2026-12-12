@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-label="TechKwon">
 <defs>
-  <clipPath id="hc"><rect width="880" height="360" rx="16"/></clipPath>
+  <clipPath id="hc"><rect width="879" height="360" rx="16"/></clipPath>
   <clipPath id="nameclip"><text class="s" x="52" y="190" font-size="92" font-weight="800" letter-spacing="-3.3">TechKwon</text></clipPath>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse" x="4" y="12"><path d="M24 0H0V24" fill="none" stroke="#1F2328" stroke-opacity="0.06" stroke-width="1"/></pattern>
   <radialGradient id="fadeG" cx=".7" cy=".45" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#000"/></radialGradient>
@@ -51,5 +51,5 @@
     <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화</text>
   </g>
 </g>
-<rect x=".5" y=".5" width="879" height="359" rx="15.5" fill="none" stroke="#D0D7DE" stroke-opacity="1"/>
+<rect x=".5" y=".5" width="878" height="359" rx="15.5" fill="none" stroke="#D0D7DE" stroke-opacity="1"/>
 </svg>
