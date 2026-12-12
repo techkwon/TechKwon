@@ -4,6 +4,6 @@
 <rect x=".5" y=".5" width="235" height="71" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
 <rect x="14" y="16" width="40" height="40" rx="10" fill="#6D4AFF" fill-opacity=".09"/>
 <rect x="22" y="24" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="1"/><rect x="35" y="24" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="22" y="37" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="35" y="37" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.45"/>
-<text class="s" x="66" y="33" font-size="14.5" font-weight="800" letter-spacing="-.2" fill="#1F2328">Microsoft</text>
-<text class="m" x="66" y="53" font-size="12.5" font-weight="700" letter-spacing=".6"><tspan fill="url(#g)">5</tspan><tspan fill="#59636E"> BADGES</tspan></text>
+<text class="s" x="66" y="33" font-size="15" font-weight="800" letter-spacing="-.3" fill="#1F2328">Microsoft</text>
+<text class="m" x="66" y="53" font-size="13" font-weight="700" letter-spacing=".6"><tspan fill="url(#g)">5</tspan><tspan fill="#59636E"> BADGES</tspan></text>
 </svg>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="125" height="40" viewBox="0 0 125 40" role="img" aria-label="Facebook">
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="40" viewBox="0 0 130 40" role="img" aria-label="Facebook">
 <defs><linearGradient id="gi" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="124" height="39" rx="19.5" fill="#161B22" stroke="#30363D"/>
+<rect x=".5" y=".5" width="129" height="39" rx="19.5" fill="#161B22" stroke="#30363D"/>
 <g transform="translate(16,12) scale(0.6667)" fill="none" stroke="url(#gi)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M13.2 20.8V13h2.6l.4-3h-3V8.3c0-.9.3-1.4 1.5-1.4h1.6V4.2a20 20 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 4V10H7.6v3h2.6v7.8"/></g>
-<text class="s" x="73.5" y="25" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF3">Facebook</text>
+<text class="s" x="76.0" y="25.5" text-anchor="middle" font-size="15" font-weight="700" fill="#E6EDF3">Facebook</text>
 </svg>

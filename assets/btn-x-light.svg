@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="40" viewBox="0 0 68 40" role="img" aria-label="X">
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="40" viewBox="0 0 69 40" role="img" aria-label="X">
 <defs><linearGradient id="gi" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="67" height="39" rx="19.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x=".5" y=".5" width="68" height="39" rx="19.5" fill="#FFFFFF" stroke="#D0D7DE"/>
 <g transform="translate(16,12) scale(0.6667)" fill="none" stroke="url(#gi)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4 4 20"/></g>
-<text class="s" x="45.0" y="25" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2328">X</text>
+<text class="s" x="45.5" y="25.5" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2328">X</text>
 </svg>
