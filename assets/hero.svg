@@ -9,7 +9,7 @@
   <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
   <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
   <linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
-  <linearGradient id="name" x1="56" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+  <linearGradient id="name" x1="56" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
     <stop offset="0" stop-color="#FFFFFF"/><stop offset=".42" stop-color="#FFFFFF"/><stop offset=".72" stop-color="#C4B5FD"/><stop offset="1" stop-color="#7DD3FC"/>
   </linearGradient>
   <linearGradient id="sheen" x1="-260" y1="0" x2="-60" y2="0" gradientUnits="userSpaceOnUse">
@@ -36,8 +36,8 @@
 @keyframes d1{to{transform:translate(-90px,50px) scale(1.15)}}
 @keyframes d2{to{transform:translate(70px,-40px) scale(1.2)}}
 @keyframes d3{to{transform:translate(-40px,-30px) scale(.9)}}
-.spin{animation:spin 60s linear infinite;transform-box:view-box;transform-origin:690px 196px}
-.spinr{animation:spin 90s linear infinite reverse;transform-box:view-box;transform-origin:690px 196px}
+.spin{animation:spin 60s linear infinite;transform-box:view-box;transform-origin:724px 192px}
+.spinr{animation:spin 90s linear infinite reverse;transform-box:view-box;transform-origin:724px 192px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .pulse{animation:pulse 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
@@ -61,41 +61,41 @@
 
   <!-- AI orbit -->
   <g>
-    <circle cx="690" cy="196" r="168" fill="none" stroke="#FFFFFF" stroke-opacity=".06"/>
-    <g class="spinr"><circle cx="690" cy="196" r="150" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-dasharray="2 8"/></g>
-    <g class="spin"><circle cx="690" cy="196" r="118" fill="none" stroke="url(#ring)" stroke-width="1.4"/></g>
-    <circle cx="690" cy="196" r="70" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
-    <circle class="pulse" cx="690" cy="196" r="46" fill="url(#gv)" fill-opacity=".18" filter="url(#soft)"/>
-    <circle cx="690" cy="196" r="40" fill="#0B0D13" stroke="url(#gv)" stroke-width="1.5"/>
-    <text class="m" x="690" y="203" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
-    <text class="m" x="690" y="262" text-anchor="middle" font-size="10" letter-spacing="2.4" fill="#8B949E">VIBE CODING</text>
+    <circle cx="724" cy="192" r="146" fill="none" stroke="#FFFFFF" stroke-opacity=".06"/>
+    <g class="spinr"><circle cx="724" cy="192" r="130" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-dasharray="2 8"/></g>
+    <g class="spin"><circle cx="724" cy="192" r="106" fill="none" stroke="url(#ring)" stroke-width="1.4"/></g>
+    <circle cx="724" cy="192" r="64" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <circle class="pulse" cx="724" cy="192" r="46" fill="url(#gv)" fill-opacity=".18" filter="url(#soft)"/>
+    <circle cx="724" cy="192" r="40" fill="#0B0D13" stroke="url(#gv)" stroke-width="1.5"/>
+    <text class="m" x="724" y="199" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+    <text class="m" x="724" y="252" text-anchor="middle" font-size="10" letter-spacing="2.4" fill="#8B949E">VIBE CODING</text>
     
   <g>
-    <animateMotion dur="40s" repeatCount="indefinite" path="M690.0,78.0 A118,118 0 1,1 690.0,314.0 A118,118 0 1,1 690.0,78.0" />
+    <animateMotion dur="40s" repeatCount="indefinite" path="M724.0,86.0 A106,106 0 1,1 724.0,298.0 A106,106 0 1,1 724.0,86.0" />
     <rect x="-32.6" y="-13" width="65.2" height="26" rx="13" fill="#0F1218" stroke="url(#gv)" stroke-width="1"/>
     <circle cx="-21.6" cy="0" r="3" fill="url(#gv)"/>
     <text class="m" x="5.0" y="4.2" text-anchor="middle" font-size="12" font-weight="600" fill="#E6EDF3">Gemini</text>
   </g>
   <g>
-    <animateMotion dur="40s" repeatCount="indefinite" path="M802.2,159.5 A118,118 0 1,1 577.8,232.5 A118,118 0 1,1 802.2,159.5" />
+    <animateMotion dur="40s" repeatCount="indefinite" path="M824.8,159.2 A106,106 0 1,1 623.2,224.8 A106,106 0 1,1 824.8,159.2" />
     <rect x="-21.8" y="-13" width="43.6" height="26" rx="13" fill="#0F1218" stroke="url(#gv)" stroke-width="1"/>
     <circle cx="-10.8" cy="0" r="3" fill="url(#gv)"/>
     <text class="m" x="5.0" y="4.2" text-anchor="middle" font-size="12" font-weight="600" fill="#E6EDF3">GPT</text>
   </g>
   <g>
-    <animateMotion dur="40s" repeatCount="indefinite" path="M759.4,291.5 A118,118 0 1,1 620.6,100.5 A118,118 0 1,1 759.4,291.5" />
+    <animateMotion dur="40s" repeatCount="indefinite" path="M786.3,277.8 A106,106 0 1,1 661.7,106.2 A106,106 0 1,1 786.3,277.8" />
     <rect x="-32.6" y="-13" width="65.2" height="26" rx="13" fill="#0F1218" stroke="url(#gv)" stroke-width="1"/>
     <circle cx="-21.6" cy="0" r="3" fill="url(#gv)"/>
     <text class="m" x="5.0" y="4.2" text-anchor="middle" font-size="12" font-weight="600" fill="#E6EDF3">Claude</text>
   </g>
   <g>
-    <animateMotion dur="40s" repeatCount="indefinite" path="M620.6,291.5 A118,118 0 1,1 759.4,100.5 A118,118 0 1,1 620.6,291.5" />
+    <animateMotion dur="40s" repeatCount="indefinite" path="M661.7,277.8 A106,106 0 1,1 786.3,106.2 A106,106 0 1,1 661.7,277.8" />
     <rect x="-25.4" y="-13" width="50.8" height="26" rx="13" fill="#0F1218" stroke="url(#gv)" stroke-width="1"/>
     <circle cx="-14.4" cy="0" r="3" fill="url(#gv)"/>
     <text class="m" x="5.0" y="4.2" text-anchor="middle" font-size="12" font-weight="600" fill="#E6EDF3">Grok</text>
   </g>
   <g>
-    <animateMotion dur="40s" repeatCount="indefinite" path="M577.8,159.5 A118,118 0 1,1 802.2,232.5 A118,118 0 1,1 577.8,159.5" />
+    <animateMotion dur="40s" repeatCount="indefinite" path="M623.2,159.2 A106,106 0 1,1 824.8,224.8 A106,106 0 1,1 623.2,159.2" />
     <rect x="-25.4" y="-13" width="50.8" height="26" rx="13" fill="#0F1218" stroke="url(#gv)" stroke-width="1"/>
     <circle cx="-14.4" cy="0" r="3" fill="url(#gv)"/>
     <text class="m" x="5.0" y="4.2" text-anchor="middle" font-size="12" font-weight="600" fill="#E6EDF3">Muse</text>
@@ -108,8 +108,8 @@
     <text class="m" x="74" y="90" font-size="11.5" letter-spacing="2.2" fill="#8B949E">TEACHER · CODE ENTHUSIAST · AI INSTRUCTOR</text>
   </g>
   <g class="reveal">
-    <text class="s" x="52" y="196" font-size="108" font-weight="800" letter-spacing="-4" fill="url(#name)">TechKwon</text>
-    <text class="s" x="52" y="196" font-size="108" font-weight="800" letter-spacing="-4" fill="url(#sheen)" opacity=".55">TechKwon</text>
+    <text class="s" x="52" y="192" font-size="98" font-weight="800" letter-spacing="-3.5" fill="url(#name)">TechKwon</text>
+    <text class="s" x="52" y="192" font-size="98" font-weight="800" letter-spacing="-3.5" fill="url(#sheen)" opacity=".55">TechKwon</text>
   </g>
   <g class="up" style="animation-delay:.7s">
     <text class="s" x="56" y="248" font-size="27" font-weight="700" letter-spacing="-.6" fill="#F0F3F6">교사들의 AI 문제를 해결하는 테크권</text>
