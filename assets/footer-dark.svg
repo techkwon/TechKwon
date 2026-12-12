@@ -3,9 +3,9 @@
 <linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
 <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}.cur{animation:b 1s steps(1) 6}@keyframes b{50%{opacity:0}}.orb{animation:spin 16s linear infinite;transform-box:view-box;transform-origin:440px 38px}@keyframes spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="879" height="149" rx="15.5" fill="#0D1117" stroke="#30363D"/>
+<rect x=".5" y=".5" width="878" height="149" rx="15.5" fill="#0D1117" stroke="#30363D"/>
 <rect x="300" y="0" width="280" height="1.5" fill="url(#top)"/>
-<circle cx="440" cy="38" r="17" fill="none" stroke="#A78BFA" stroke-opacity=".35" stroke-dasharray="2 5"/>
+<circle cx="440" cy="38" r="17" fill="none" stroke="#A78BFA" stroke-opacity=".6" stroke-width="1.4" stroke-dasharray="3 4"/>
 <circle cx="440" cy="38" r="7" fill="url(#gv)"/>
 <g class="orb"><circle cx="457" cy="38" r="3" fill="#38BDF8"/></g>
 <text class="m" x="440" y="88" text-anchor="middle" font-size="15" textLength="420" lengthAdjust="spacing" fill="#A6AEB8"><tspan fill="url(#g)" font-weight="700">while</tspan> (alive) { learn(); teach(); build(); }</text>
