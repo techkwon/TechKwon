@@ -4,6 +4,6 @@
 <rect x=".5" y=".5" width="235" height="71" rx="14" fill="#161B22" stroke="#30363D"/>
 <rect x="14" y="16" width="40" height="40" rx="10" fill="#A78BFA" fill-opacity=".14"/>
 <rect x="21" y="23" width="26" height="26" rx="8" fill="none" stroke="#E6EDF3" stroke-width="2.2"/><path d="M30.5 43V29.5h4.5a3.8 3.8 0 0 1 0 7.6h-4.5" fill="none" stroke="#E6EDF3" stroke-width="2.2" stroke-linejoin="round"/>
-<text class="s" x="66" y="33" font-size="14.5" font-weight="800" letter-spacing="-.2" fill="#E6EDF3">Padlet</text>
-<text class="m" x="66" y="53" font-size="12.5" font-weight="700" letter-spacing=".6"><tspan fill="url(#g)">1</tspan><tspan fill="#A6AEB8"> BADGE</tspan></text>
+<text class="s" x="66" y="33" font-size="15" font-weight="800" letter-spacing="-.3" fill="#E6EDF3">Padlet</text>
+<text class="m" x="66" y="53" font-size="13" font-weight="700" letter-spacing=".6"><tspan fill="url(#g)">1</tspan><tspan fill="#A6AEB8"> BADGE</tspan></text>
 </svg>

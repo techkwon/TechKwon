@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img" aria-label="02 WHO I AM">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="134" viewBox="0 0 880 134" role="img" aria-label="02 WHO I AM">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
 <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
@@ -6,5 +6,5 @@
 <text class="s" x="440.0" y="72" text-anchor="middle" font-size="30" font-weight="800" letter-spacing="-.8" fill="#E6EDF3">교육과 기술이 만나는 곳</text>
 <rect x="360.0" y="89" width="160" height="2" rx="1" fill="url(#ln)"/>
 <circle cx="440.0" cy="90" r="2.6" fill="#38BDF8"/>
-
+<text class="s" x="440.0" y="124" text-anchor="middle" font-size="15" fill="#A6AEB8">가르치고, 만들고, 나눕니다</text>
 </svg>

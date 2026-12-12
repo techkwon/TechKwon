@@ -6,11 +6,11 @@
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <g clip-path="url(#cc)"><rect x="8" width="432" height="204" fill="#FFFFFF"/><rect x="8" width="432" height="204" fill="url(#glow)"/></g>
 <rect x="8.5" y=".5" width="431" height="203" rx="15.5" fill="none" stroke="#D0D7DE"/>
-<text class="m" x="36" y="44" font-size="13" letter-spacing="1.4" font-weight="700"><tspan fill="url(#g)">02</tspan><tspan fill="#59636E">  /  CLASSROOM QUIZ</tspan></text>
-<text class="s" x="35" y="94" font-size="26" font-weight="800" letter-spacing="-.6" fill="#1F2328">Gemini-Quiz</text>
-<text class="s" x="36" y="124" font-size="15.5" fill="#59636E">Gemini로 만드는 실시간 수업 퀴즈</text>
+<text class="m" x="36" y="44" font-size="13" letter-spacing="1.4" font-weight="700" fill="#59636E">CLASSROOM QUIZ</text>
+<text class="s" x="35" y="92" font-size="26" font-weight="800" letter-spacing="-.6" fill="#1F2328">Gemini-Quiz</text>
+<text class="s" x="36" y="124" font-size="16" fill="#59636E">Gemini로 만드는 실시간 수업 퀴즈</text>
 <line x1="36" y1="150.5" x2="412" y2="150.5" stroke="#D0D7DE"/>
 <circle cx="41" cy="174" r="5" fill="#3178C6"/>
-<text class="s" x="54" y="179" font-size="14" font-weight="500" fill="#59636E">TypeScript  ·  Firebase</text>
-<text class="s" x="412" y="179" text-anchor="end" font-size="14" font-weight="700" fill="url(#g)">View repository →</text>
+<text class="s" x="54" y="179" font-size="15" font-weight="500" fill="#59636E">TypeScript  ·  Firebase</text>
+<text class="s" x="412" y="179" text-anchor="end" font-size="15" font-weight="700" fill="url(#g)">View repository →</text>
 </svg>
