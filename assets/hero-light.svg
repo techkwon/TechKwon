@@ -48,8 +48,7 @@
   </g>
   <g class="up" style="animation-delay:.8s">
     <rect x="56" y="266" width="4" height="30" rx="2" fill="url(#gv)"/>
-    <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화</text>
-    <text class="m" x="344" y="287" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#57606A">AI FOR EVERYONE<tspan class="cur" fill="#0284C7"> ▍</tspan></text>
+    <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화<tspan class="m" dx="16" dy="-1" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#57606A">AI FOR EVERYONE</tspan><tspan class="cur m" font-size="12.5" fill="#0284C7"> ▍</tspan></text>
   </g>
 </g>
 <rect x=".5" y=".5" width="879" height="359" rx="19.5" fill="none" stroke="#D0D7DE" stroke-opacity="1"/>
