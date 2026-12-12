@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="Vibe coding stack: Gemini, GPT, Claude, Grok, Muse">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset=".5" stop-color="#0EA5E9" stop-opacity=".2"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs>
+<style>
+.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}
+.up{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.ring{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}.edge{opacity:0;animation:edge 4s ease-in-out infinite}@keyframes edge{0%,100%{opacity:0}50%{opacity:.9}}
+</style>
+<g class="up" style="animation-delay:0.10s">
+<rect x="0.5" y=".5" width="162.2" height="195" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="0.5" y=".5" width="162.2" height="195" rx="16" fill="none" stroke="url(#gb)" stroke-width="1.2" class="edge" style="animation-delay:0.0s"/>
+<circle cx="81.6" cy="64" r="30" fill="#7C5CFF" fill-opacity=".10"/>
+<circle class="ring" cx="81.6" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:0.0s"/>
+<path d="M81.6,49 C83.6,60 85.6,62 96.6,64 C85.6,66 83.6,68 81.6,79 C79.6,68 77.6,66 66.6,64 C77.6,62 79.6,60 81.6,49Z" fill="url(#gd)"/>
+<text class="s" x="81.6" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#1F2328">Gemini</text>
+<text class="m" x="81.6" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#8C959F">AI · 01</text>
+<rect x="63.6" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
+</g><g class="up" style="animation-delay:0.19s">
+<rect x="179.7" y=".5" width="162.2" height="195" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="179.7" y=".5" width="162.2" height="195" rx="16" fill="none" stroke="url(#gb)" stroke-width="1.2" class="edge" style="animation-delay:0.8s"/>
+<circle cx="260.8" cy="64" r="30" fill="#7C5CFF" fill-opacity=".10"/>
+<circle class="ring" cx="260.8" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-1.3s"/>
+<polygon points="260.8,50.0 272.9,57.0 272.9,71.0 260.8,78.0 248.7,71.0 248.7,57.0" fill="none" stroke="url(#gd)" stroke-width="2" stroke-linejoin="round"/><circle cx="260.8" cy="64" r="4.5" fill="url(#gd)"/>
+<text class="s" x="260.8" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#1F2328">GPT</text>
+<text class="m" x="260.8" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#8C959F">AI · 02</text>
+<rect x="242.8" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
+</g><g class="up" style="animation-delay:0.28s">
+<rect x="358.9" y=".5" width="162.2" height="195" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="358.9" y=".5" width="162.2" height="195" rx="16" fill="none" stroke="url(#gb)" stroke-width="1.2" class="edge" style="animation-delay:1.6s"/>
+<circle cx="440.0" cy="64" r="30" fill="#7C5CFF" fill-opacity=".10"/>
+<circle class="ring" cx="440.0" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-2.6s"/>
+<g stroke="url(#gd)" stroke-width="2.2" stroke-linecap="round"><line x1="445.0" y1="64.0" x2="455.0" y2="64.0"/><line x1="444.3" y1="66.5" x2="453.0" y2="71.5"/><line x1="442.5" y1="68.3" x2="447.5" y2="77.0"/><line x1="440.0" y1="69.0" x2="440.0" y2="79.0"/><line x1="437.5" y1="68.3" x2="432.5" y2="77.0"/><line x1="435.7" y1="66.5" x2="427.0" y2="71.5"/><line x1="435.0" y1="64.0" x2="425.0" y2="64.0"/><line x1="435.7" y1="61.5" x2="427.0" y2="56.5"/><line x1="437.5" y1="59.7" x2="432.5" y2="51.0"/><line x1="440.0" y1="59.0" x2="440.0" y2="49.0"/><line x1="442.5" y1="59.7" x2="447.5" y2="51.0"/><line x1="444.3" y1="61.5" x2="453.0" y2="56.5"/></g>
+<text class="s" x="440.0" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#1F2328">Claude</text>
+<text class="m" x="440.0" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#8C959F">AI · 03</text>
+<rect x="422.0" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
+</g><g class="up" style="animation-delay:0.37s">
+<rect x="538.1" y=".5" width="162.2" height="195" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="538.1" y=".5" width="162.2" height="195" rx="16" fill="none" stroke="url(#gb)" stroke-width="1.2" class="edge" style="animation-delay:2.4s"/>
+<circle cx="619.2" cy="64" r="30" fill="#7C5CFF" fill-opacity=".10"/>
+<circle class="ring" cx="619.2" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-3.9s"/>
+<circle cx="619.2" cy="64" r="12" fill="none" stroke="url(#gd)" stroke-width="2"/><line x1="605.2" y1="78" x2="633.2" y2="50" stroke="url(#gd)" stroke-width="2.2" stroke-linecap="round"/>
+<text class="s" x="619.2" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#1F2328">Grok</text>
+<text class="m" x="619.2" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#8C959F">AI · 04</text>
+<rect x="601.2" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
+</g><g class="up" style="animation-delay:0.46s">
+<rect x="717.3" y=".5" width="162.2" height="195" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="717.3" y=".5" width="162.2" height="195" rx="16" fill="none" stroke="url(#gb)" stroke-width="1.2" class="edge" style="animation-delay:3.2s"/>
+<circle cx="798.4" cy="64" r="30" fill="#7C5CFF" fill-opacity=".10"/>
+<circle class="ring" cx="798.4" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-5.2s"/>
+<path d="M783.4,64 q3.75,-11 7.5,0 t7.5,0 t7.5,0 t7.5,0" fill="none" stroke="url(#gd)" stroke-width="2.2" stroke-linecap="round"/><circle cx="798.4" cy="64" r="15" fill="none" stroke="url(#gd)" stroke-opacity=".35" stroke-width="1.2"/>
+<text class="s" x="798.4" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#1F2328">Muse</text>
+<text class="m" x="798.4" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#8C959F">AI · 05</text>
+<rect x="780.4" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
+</g>
+</svg>
