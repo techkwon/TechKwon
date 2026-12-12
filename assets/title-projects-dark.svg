@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+<style>.ln{animation:ln 1.6s cubic-bezier(.7,0,.2,1) both}@keyframes ln{from{transform:scaleX(0)}to{transform:scaleX(1)}}.ln{transform-origin:600px 0}
+.dot{animation:dot 3s linear infinite}@keyframes dot{from{transform:translateX(0)}to{transform:translateX(560px)}}
+.in{animation:in .9s ease-out both}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.bl{animation:bl 1.2s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<defs><linearGradient id="u" x1="0" x2="1"><stop offset="0" stop-color="#c084fc" stop-opacity="0"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></linearGradient>
+<filter id="gl" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g class="in"><text x="600" y="58" text-anchor="middle" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="36" font-weight="900" letter-spacing="6" fill="#f0f6fc"><tspan font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="20" font-weight="700" fill="#c084fc" letter-spacing="1" dy="-10">03</tspan><tspan dx="14" dy="10">FEATURED PROJECTS</tspan></text>
+<text x="600" y="86" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'Courier New',monospace" font-size="14" fill="#8b949e"><tspan fill="#c084fc">//</tspan> 대표 프로젝트<tspan class="bl" fill="#c084fc"> _</tspan></text></g>
+<rect class="ln" x="300" y="100" width="600" height="2" fill="url(#u)"/>
+<g class="dot" filter="url(#gl)"><circle cx="320" cy="101" r="3.5" fill="#c084fc"/></g>
+</svg>
