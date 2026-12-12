@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="56" viewBox="0 0 150 56" role="img" aria-label="Prompt Design in Vertex AI Skill Badge">
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="56" viewBox="0 0 140 56" role="img" aria-label="Prompt Design in Vertex AI Skill Badge">
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<text class="s" x="10" y="25" font-size="13" font-weight="700" fill="#E6EDF3">Prompt Design</text>
-<text class="s" x="10" y="44" font-size="13" font-weight="500" fill="#A6AEB8">Vertex AI · Skill Badge</text>
+<rect width="140" height="56" fill="#161B22"/>
+<text class="s" x="10" y="25" font-size="13" font-weight="700" letter-spacing="-.2" fill="#E6EDF3">Prompt Design</text>
+<text class="s" x="10" y="44" font-size="13" font-weight="500" fill="#B1BAC4">Vertex AI</text>
 </svg>

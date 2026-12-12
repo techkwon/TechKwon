@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-label="TechKwon">
 <defs>
   <clipPath id="hc"><rect width="880" height="360" rx="16"/></clipPath>
-  <clipPath id="nameclip"><text class="s" x="52" y="190" font-size="98" font-weight="800" letter-spacing="-3.5">TechKwon</text></clipPath>
+  <clipPath id="nameclip"><text class="s" x="52" y="190" font-size="92" font-weight="800" letter-spacing="-3.3">TechKwon</text></clipPath>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse" x="4" y="12"><path d="M24 0H0V24" fill="none" stroke="#1F2328" stroke-opacity="0.06" stroke-width="1"/></pattern>
   <radialGradient id="fadeG" cx=".7" cy=".45" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#000"/></radialGradient>
   <mask id="fade"><rect width="880" height="360" fill="url(#fadeG)"/></mask>
   <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
   <linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/></linearGradient>
-  <linearGradient id="name" x1="276" y1="0" x2="535" y2="0" gradientUnits="userSpaceOnUse">
+  <linearGradient id="name" x1="262" y1="0" x2="505" y2="0" gradientUnits="userSpaceOnUse">
     <stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/>
   </linearGradient>
   <linearGradient id="sheen" x1="-260" y1="0" x2="-60" y2="0" gradientUnits="userSpaceOnUse">
@@ -37,10 +37,10 @@
   </g>
   <g class="up" style="animation-delay:.05s">
     <circle cx="60" cy="86" r="4" fill="url(#gv)"/>
-    <text class="m" x="74" y="90.5" font-size="13" font-weight="700" letter-spacing="1.2" fill="#57606A">AI FOR EVERYONE</text>
+    <text class="m" x="74" y="90.5" font-size="13" font-weight="700" letter-spacing="1.2" fill="#57606A">VIBE CODING TEACHER · AI FOR EVERYONE</text>
   </g>
   <g class="reveal">
-    <text class="s" x="52" y="190" font-size="98" font-weight="800" letter-spacing="-3.5"><tspan fill="#1F2328">Tech</tspan><tspan fill="url(#name)">Kwon</tspan></text>
+    <text class="s" x="52" y="190" font-size="92" font-weight="800" letter-spacing="-3.3"><tspan fill="#1F2328">Tech</tspan><tspan fill="url(#name)">Kwon</tspan></text>
     <g clip-path="url(#nameclip)" opacity="0.35"><rect class="sh" x="-260" y="90" width="200" height="120" fill="url(#sheen)"/></g>
   </g>
   <g class="up" style="animation-delay:.6s">
@@ -48,7 +48,7 @@
   </g>
   <g class="up" style="animation-delay:.8s">
     <rect x="56" y="266" width="4" height="30" rx="2" fill="url(#gv)"/>
-    <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화<tspan class="cur m" font-size="13" fill="#0284C7"> ▍</tspan></text>
+    <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화</text>
   </g>
 </g>
 <rect x=".5" y=".5" width="879" height="359" rx="15.5" fill="none" stroke="#D0D7DE" stroke-opacity="1"/>
