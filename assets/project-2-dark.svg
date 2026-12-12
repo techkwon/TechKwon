@@ -4,7 +4,7 @@
 <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".18"/><stop offset=".6" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
 </defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<g clip-path="url(#cc)"><rect x="8" width="432" height="204" fill="#161B22"/><rect x="8" width="432" height="204" fill="url(#glow)"/></g>
+<g clip-path="url(#cc)"><rect x="8" width="432" height="204" fill="#0D1117"/><rect x="8" width="432" height="204" fill="url(#glow)"/></g>
 <rect x="8.5" y=".5" width="431" height="203" rx="15.5" fill="none" stroke="#30363D"/>
 <text class="m" x="36" y="44" font-size="13" letter-spacing="1.4" font-weight="700" fill="#A6AEB8">CLASSROOM QUIZ</text>
 <rect x="400.5" y="30.5" width="23" height="23" rx="6" fill="none" stroke="#30363D"/>
