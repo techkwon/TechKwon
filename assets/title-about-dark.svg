@@ -2,7 +2,7 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
 <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<text class="m" x="440.0" y="32" text-anchor="middle" font-size="13" letter-spacing="1.6" font-weight="700"><tspan fill="url(#g)">02</tspan><tspan fill="#A6AEB8">  /  WHO I AM</tspan></text>
+<text class="m" x="440.0" y="32" text-anchor="middle" font-size="14" letter-spacing="1.6" font-weight="700"><tspan fill="url(#g)">02</tspan><tspan fill="#A6AEB8">  /  WHO I AM</tspan></text>
 <text class="s" x="440.0" y="72" text-anchor="middle" font-size="30" font-weight="800" letter-spacing="-.8" fill="#E6EDF3">교육과 기술이 만나는 곳</text>
 <rect x="360.0" y="89" width="160" height="2" rx="1" fill="url(#ln)"/>
 <circle cx="440.0" cy="90" r="2.6" fill="#38BDF8"/>
