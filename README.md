@@ -78,12 +78,12 @@
 ## 📌 Featured Projects
 
 <p>
-  <a href="https://github.com/techkwon/pdf2pptx"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=pdf2pptx&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7" alt="pdf2pptx" /></a>
-  <a href="https://github.com/techkwon/Gemini-Quiz"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=Gemini-Quiz&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7" alt="Gemini-Quiz" /></a>
+  <a href="https://github.com/techkwon/pdf2pptx"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=pdf2pptx&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7&cache_seconds=86400" alt="pdf2pptx" /></a>
+  <a href="https://github.com/techkwon/Gemini-Quiz"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=Gemini-Quiz&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7&cache_seconds=86400" alt="Gemini-Quiz" /></a>
 </p>
 <p>
-  <a href="https://github.com/techkwon/school-report-with-solar"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=school-report-with-solar&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7" alt="school-report-with-solar" /></a>
-  <a href="https://github.com/techkwon/Class-SNA2"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=Class-SNA2&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7" alt="Class-SNA2" /></a>
+  <a href="https://github.com/techkwon/school-report-with-solar"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=school-report-with-solar&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7&cache_seconds=86400" alt="school-report-with-solar" /></a>
+  <a href="https://github.com/techkwon/Class-SNA2"><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/pin/?username=techkwon&repo=Class-SNA2&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=FF6B9D&icon_color=79dafa&text_color=a9fef7&cache_seconds=86400" alt="Class-SNA2" /></a>
 </p>
 
 ## 📊 GitHub Stats
