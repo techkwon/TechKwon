@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="125" height="40" viewBox="0 0 125 40" role="img" aria-label="YouTube">
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="40" viewBox="0 0 117 40" role="img" aria-label="YouTube">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/></linearGradient><linearGradient id="gi" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="124" height="39" rx="19.5" fill="#FFFFFF" stroke="#D0D7DE"/>
-<g transform="translate(18,12) scale(0.6667)" fill="none" stroke="url(#gi)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3Z"/></g>
-<text class="s" x="42" y="25" font-size="14" font-weight="700" fill="#1F2328">YouTube</text>
+<rect x=".5" y=".5" width="116" height="39" rx="19.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+<g transform="translate(16,12) scale(0.6667)" fill="none" stroke="url(#gi)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3Z"/></g>
+<text class="s" x="40" y="25" font-size="14" font-weight="700" fill="#1F2328">YouTube</text>
 </svg>
