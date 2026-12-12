@@ -11,7 +11,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-about-dark.svg" /><img src="./assets/title-about-light.svg" alt="02 WHO I AM · 코딩하는 교사, 테크권" width="100%" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" /><img src="./assets/about-light.svg" alt="01 WHO I AM · 코딩하는 교사, 테크권" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" /><img src="./assets/about-light.svg" alt="EDUCATOR: 중학교(Middle School)에서 학생들을 가르치고 있습니다. 교육과 기술이 만나는 지점에 대해 이야기 나누는 것을 좋아합니다. VIBE CODER: TypeScript, Python 등을 배우며 교육적 활용 방안을 연구합니다. 에듀테크(EdTech) 도구로 수업을 개선하는 데 관심이 많습니다. INSTRUCTOR: 교사를 위한 AI 교육과 바이브코딩 연수를 진행합니다. 수업과 학교 업무에 바로 쓰는 실전 강의와 자료를 나눕니다. GEG 의정부 Leader · Google for Education Certified Innovator · Trainer · Microsoft Elevate Educator Expert 2026-2027" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg" /><img src="./assets/title-stack-light.svg" alt="03 VIBE CODING STACK · AI와 함께 만드는 기술" width="100%" /></picture>
 
@@ -31,6 +31,6 @@
 
 <p><a href="https://techkwon.kr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg" /><img src="./assets/btn-website-light.svg" alt="Website" height="40" /></picture></a>&emsp;<a href="https://www.youtube.com/@TechKwon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-youtube-dark.svg" /><img src="./assets/btn-youtube-light.svg" alt="YouTube" height="40" /></picture></a>&emsp;<a href="https://blog.naver.com/tech_kwon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-dark.svg" /><img src="./assets/btn-blog-light.svg" alt="Naver Blog" height="40" /></picture></a>&emsp;<a href="https://www.instagram.com/techkwon/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg" /><img src="./assets/btn-instagram-light.svg" alt="Instagram" height="40" /></picture></a>&emsp;<a href="https://www.threads.com/@techkwon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-threads-dark.svg" /><img src="./assets/btn-threads-light.svg" alt="Threads" height="40" /></picture></a>&emsp;<a href="https://www.facebook.com/techkwon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-facebook-dark.svg" /><img src="./assets/btn-facebook-light.svg" alt="Facebook" height="40" /></picture></a>&emsp;<a href="https://x.com/TechKwon9"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" /><img src="./assets/btn-x-light.svg" alt="X" height="40" /></picture></a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img src="./assets/footer-light.svg" alt="while (alive) {{ learn(); teach(); build(); }}" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img src="./assets/footer-light.svg" alt="while (alive) { learn(); teach(); build(); }" width="100%" /></picture>
 
 </div>
