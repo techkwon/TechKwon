@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="204" viewBox="0 0 440 204" role="img" aria-label="Gemini-Quiz">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="214" viewBox="0 0 440 214" role="img" aria-label="Gemini-Quiz">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
 <clipPath id="cc"><rect x="8" width="432" height="204" rx="16"/></clipPath>
 <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".18"/><stop offset=".6" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
@@ -7,10 +7,11 @@
 <g clip-path="url(#cc)"><rect x="8" width="432" height="204" fill="#161B22"/><rect x="8" width="432" height="204" fill="url(#glow)"/></g>
 <rect x="8.5" y=".5" width="431" height="203" rx="15.5" fill="none" stroke="#30363D"/>
 <text class="m" x="36" y="44" font-size="13" letter-spacing="1.4" font-weight="700" fill="#A6AEB8">CLASSROOM QUIZ</text>
+<rect x="400.5" y="30.5" width="23" height="23" rx="6" fill="none" stroke="#30363D"/>
+<path d="M408.5 45.5 L415.5 38.5 M410 38.5 H415.5 V44" fill="none" stroke="url(#g)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="s" x="35" y="92" font-size="26" font-weight="800" letter-spacing="-.6" fill="#E6EDF3">Gemini-Quiz</text>
 <text class="s" x="36" y="124" font-size="16" fill="#A6AEB8">Gemini로 만드는 실시간 수업 퀴즈</text>
 <line x1="36" y1="150.5" x2="412" y2="150.5" stroke="#30363D"/>
 <circle cx="41" cy="174" r="5" fill="#3178C6"/>
 <text class="s" x="54" y="179" font-size="15" font-weight="500" fill="#A6AEB8">TypeScript  ·  Firebase</text>
-<text class="s" x="412" y="179" text-anchor="end" font-size="15" font-weight="700" fill="url(#g)">View repository →</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-label="TechKwon">
 <defs>
-  <clipPath id="hc"><rect width="880" height="360" rx="20"/></clipPath>
+  <clipPath id="hc"><rect width="880" height="360" rx="16"/></clipPath>
   <clipPath id="nameclip"><text class="s" x="52" y="190" font-size="98" font-weight="800" letter-spacing="-3.5">TechKwon</text></clipPath>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse" x="4" y="12"><path d="M24 0H0V24" fill="none" stroke="#1F2328" stroke-opacity="0.06" stroke-width="1"/></pattern>
   <radialGradient id="fadeG" cx=".7" cy=".45" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#000"/></radialGradient>
@@ -16,28 +16,28 @@
   <linearGradient id="motto" x1="72" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/></linearGradient>
   <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D4AFF"/><stop offset=".5" stop-color="#0284C7" stop-opacity=".25"/><stop offset="1" stop-color="#6D4AFF"/></linearGradient>
 </defs>
-<style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.orb{animation:spin 14s cubic-bezier(.45,0,.2,1) 1.2s 1 both;transform-box:view-box;transform-origin:724px 180px}.ctr{animation:spin 14s cubic-bezier(.45,0,.2,1) 1.2s 1 reverse both;transform-box:fill-box;transform-origin:center}@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}.cur{animation:blink 1.1s steps(1) 5}@keyframes blink{50%{opacity:0}}.reveal{animation:reveal 1.3s cubic-bezier(.7,0,.2,1) .1s both}@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.sh{animation:sh 1.6s cubic-bezier(.4,0,.2,1) 1.5s both}@keyframes sh{from{transform:translateX(0)}to{transform:translateX(900px)}}.fade{animation:fade 1.6s ease-out both}@keyframes fade{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.orb{animation:spin 14s cubic-bezier(.45,0,.2,1) 1.2s 1 both;transform-box:view-box;transform-origin:688px 180px}.ctr{animation:spinr 14s cubic-bezier(.45,0,.2,1) 1.2s 1 both;transform-box:fill-box;transform-origin:center}@keyframes spinr{from{transform:rotate(0)}to{transform:rotate(-360deg)}}@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}.cur{animation:blink 1.1s steps(1) 5}@keyframes blink{50%{opacity:0}}.reveal{animation:reveal 1.3s cubic-bezier(.7,0,.2,1) .1s both}@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.sh{animation:sh 1.6s cubic-bezier(.4,0,.2,1) 1.5s both}@keyframes sh{from{transform:translateX(0)}to{transform:translateX(900px)}}.fade{animation:fade 1.6s ease-out both}@keyframes fade{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <g clip-path="url(#hc)">
   <rect width="880" height="360" fill="#FAF9FF"/>
   <g filter="url(#blur)">
-    <ellipse cx="700" cy="140" rx="230" ry="150" fill="#7C5CFF" fill-opacity="0.32"/>
-    <ellipse cx="800" cy="330" rx="210" ry="120" fill="#0EA5E9" fill-opacity="0.28"/>
+    <ellipse cx="664" cy="140" rx="230" ry="150" fill="#7C5CFF" fill-opacity="0.32"/>
+    <ellipse cx="764" cy="330" rx="210" ry="120" fill="#0EA5E9" fill-opacity="0.28"/>
     <ellipse cx="160" cy="380" rx="260" ry="100" fill="#7C5CFF" fill-opacity="0.12"/>
   </g>
   <rect width="880" height="360" fill="url(#grid)" mask="url(#fade)"/>
   <g class="fade">
-    <circle cx="724" cy="180" r="140" fill="none" stroke="#1F2328" stroke-opacity="0.07"/>
-    <circle cx="724" cy="180" r="130" fill="none" stroke="#1F2328" stroke-opacity="0.12" stroke-dasharray="2 8"/>
-    <circle cx="724" cy="180" r="106" fill="none" stroke="url(#ring)" stroke-width="1.4"/>
-    <circle cx="724" cy="180" r="64" fill="none" stroke="#1F2328" stroke-opacity="0.10"/>
-    <circle cx="724" cy="180" r="52" fill="url(#gv)" fill-opacity=".14"/>
-    <circle cx="724" cy="180" r="40" fill="#FFFFFF" stroke="url(#gv)" stroke-width="1.5"/>
-    <text class="m" x="724" y="187" text-anchor="middle" font-size="20" font-weight="700" fill="#1F2328">&lt;/&gt;</text>
-    <g class="orb"><g transform="translate(724.0,74.0)"><g class="ctr"><rect x="-41.8" y="-15" width="83.5" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-26.8" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Gemini</text></g></g><g transform="translate(824.8,147.2)"><g class="ctr"><rect x="-32.9" y="-15" width="65.9" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-17.9" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">GPT</text></g></g><g transform="translate(786.3,265.8)"><g class="ctr"><rect x="-41.9" y="-15" width="83.7" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-26.9" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Claude</text></g></g><g transform="translate(661.7,265.8)"><g class="ctr"><rect x="-34.6" y="-15" width="69.2" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-19.6" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Grok</text></g></g><g transform="translate(623.2,147.2)"><g class="ctr"><rect x="-37.1" y="-15" width="74.2" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-22.1" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Muse</text></g></g></g>
+    <circle cx="688" cy="180" r="140" fill="none" stroke="#1F2328" stroke-opacity="0.07"/>
+    <circle cx="688" cy="180" r="130" fill="none" stroke="#1F2328" stroke-opacity="0.12" stroke-dasharray="2 8"/>
+    <circle cx="688" cy="180" r="106" fill="none" stroke="url(#ring)" stroke-width="1.4"/>
+    <circle cx="688" cy="180" r="64" fill="none" stroke="#1F2328" stroke-opacity="0.10"/>
+    <circle cx="688" cy="180" r="52" fill="url(#gv)" fill-opacity=".14"/>
+    <circle cx="688" cy="180" r="40" fill="#FFFFFF" stroke="url(#gv)" stroke-width="1.5"/>
+    <g fill="none" stroke="url(#gv)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M666 175 L688 165 L710 175 L688 185 Z" fill="url(#gv)" fill-opacity=".25"/><path d="M675 180 v9 q13 7 26 0 v-9"/><path d="M706 177 v12"/></g><circle cx="706" cy="191" r="2.6" fill="url(#gv)"/>
+    <g class="orb"><g transform="translate(688.0,74.0)"><g class="ctr"><rect x="-41.8" y="-15" width="83.5" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-26.8" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Gemini</text></g></g><g transform="translate(788.8,147.2)"><g class="ctr"><rect x="-32.9" y="-15" width="65.9" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-17.9" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">GPT</text></g></g><g transform="translate(750.3,265.8)"><g class="ctr"><rect x="-41.9" y="-15" width="83.7" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-26.9" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Claude</text></g></g><g transform="translate(625.7,265.8)"><g class="ctr"><rect x="-34.6" y="-15" width="69.2" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-19.6" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Grok</text></g></g><g transform="translate(587.2,147.2)"><g class="ctr"><rect x="-37.1" y="-15" width="74.2" height="30" rx="15" fill="#FFFFFF" stroke="url(#gv)"/><circle cx="-22.1" cy="0" r="3" fill="url(#gv)"/><text class="s" x="5.5" y="4.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2328">Muse</text></g></g></g>
   </g>
   <g class="up" style="animation-delay:.05s">
     <circle cx="60" cy="86" r="4" fill="url(#gv)"/>
-    <text class="m" x="74" y="90.5" font-size="13" font-weight="700" letter-spacing="1.2" fill="#57606A">github.com/techkwon</text>
+    <text class="m" x="74" y="90.5" font-size="13" font-weight="700" letter-spacing="1.2" fill="#57606A">AI FOR EVERYONE</text>
   </g>
   <g class="reveal">
     <text class="s" x="52" y="190" font-size="98" font-weight="800" letter-spacing="-3.5"><tspan fill="#1F2328">Tech</tspan><tspan fill="url(#name)">Kwon</tspan></text>
@@ -48,8 +48,8 @@
   </g>
   <g class="up" style="animation-delay:.8s">
     <rect x="56" y="266" width="4" height="30" rx="2" fill="url(#gv)"/>
-    <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화<tspan class="m" dx="16" dy="-1" font-size="13" font-weight="700" letter-spacing="1.2" fill="#57606A">AI FOR EVERYONE</tspan><tspan class="cur m" font-size="13" fill="#0284C7"> ▍</tspan></text>
+    <text class="s" x="72" y="288" font-size="20" font-weight="800" letter-spacing="-.3" fill="url(#motto)">누구나 쉽게, 인공지능 민주화<tspan class="cur m" font-size="13" fill="#0284C7"> ▍</tspan></text>
   </g>
 </g>
-<rect x=".5" y=".5" width="879" height="359" rx="19.5" fill="none" stroke="#D0D7DE" stroke-opacity="1"/>
+<rect x=".5" y=".5" width="879" height="359" rx="15.5" fill="none" stroke="#D0D7DE" stroke-opacity="1"/>
 </svg>

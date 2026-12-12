@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="236" height="72" viewBox="0 0 236 72" role="img" aria-label="Microsoft">
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="56" viewBox="0 0 226 56" role="img" aria-label="Microsoft">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="235" height="71" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
-<rect x="14" y="16" width="40" height="40" rx="10" fill="#6D4AFF" fill-opacity=".09"/>
-<rect x="22" y="24" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="1"/><rect x="35" y="24" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="22" y="37" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="35" y="37" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.45"/>
-<text class="s" x="66" y="33" font-size="15" font-weight="800" letter-spacing="-.3" fill="#1F2328">Microsoft</text>
-<text class="m" x="66" y="53" font-size="13" font-weight="700" letter-spacing=".6"><tspan fill="url(#g)">5</tspan><tspan fill="#59636E"> BADGES</tspan></text>
+<rect x="0" y="8" width="40" height="40" rx="10" fill="#6D4AFF" fill-opacity=".09"/>
+<rect x="8" y="16" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="1"/><rect x="21" y="16" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="8" y="29" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="21" y="29" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.45"/>
+<text class="s" x="54" y="25" font-size="15" font-weight="800" letter-spacing="-.3" fill="#1F2328">Microsoft</text>
+<text class="m" x="54" y="44" font-size="13" font-weight="700" letter-spacing=".6"><tspan fill="url(#g)">5</tspan><tspan fill="#59636E"> BADGES</tspan></text>
 </svg>
