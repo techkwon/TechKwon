@@ -1,14 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="248" height="68" viewBox="0 0 248 68" role="img" aria-label="Microsoft">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs>
-<style>
-.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}
-.up{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-
-</style>
-<rect x=".5" y=".5" width="247" height="67" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
-<rect x="16" y="14" width="40" height="40" rx="10" fill="#7C5CFF" fill-opacity=".10"/>
-<rect x="24" y="22" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="1"/><rect x="37" y="22" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="24" y="35" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="37" y="35" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.45"/>
-<text class="s" x="68" y="31" font-size="15" font-weight="800" letter-spacing="-.2" fill="#1F2328">Microsoft</text>
-<text class="s" x="68" y="50" font-size="12" fill="#656D76">Educator Expert · AI Skills</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="72" viewBox="0 0 248 72" role="img" aria-label="Microsoft">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs>
+<style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="247" height="71" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="16" y="16" width="40" height="40" rx="10" fill="#6D4AFF" fill-opacity=".09"/>
+<rect x="24" y="24" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="1"/><rect x="37" y="24" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="24" y="37" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.7"/><rect x="37" y="37" width="11" height="11" rx="1.5" fill="#1F2328" fill-opacity="0.45"/>
+<text class="s" x="68" y="33" font-size="15" font-weight="800" letter-spacing="-.2" fill="#1F2328">Microsoft</text>
+<text class="s" x="68" y="52" font-size="12.5" fill="#59636E">Educator Expert · AI Skills</text>
 </svg>
