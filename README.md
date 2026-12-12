@@ -10,40 +10,19 @@
 
 <img src="./assets/terminal.svg" alt="$ whoami → TechKwon (테크권) · 코딩하는 중등 교사 · mission: 교육과 기술의 연결고리를 만들어갑니다." width="100%" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-about-dark.svg" />
-  <img src="./assets/title-about-light.svg" alt="01 ABOUT · 소개" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-about-dark.svg" /><img src="./assets/title-about-light.svg" alt="01 ABOUT · 소개" width="100%" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <img src="./assets/about-light.svg" alt="EDUCATOR: 중학교(Middle School)에서 학생들을 가르치고 있습니다. 교육과 기술이 만나는 지점에 대해 이야기 나누는 것을 좋아합니다. DEVELOPER: TypeScript · Python · JavaScript 등을 배우며 교육적 활용 방안을 연구합니다. 에듀테크(EdTech) 도구로 수업을 개선하는 데 관심이 많습니다. INSTRUCTOR: 교사를 위한 AI 교육과 바이브코딩 연수를 진행합니다. 수업과 학교 업무에 바로 쓰는 실전 강의와 자료를 나눕니다. GEG 의정부 Leader · Google for Education Certified Innovator · Trainer · Microsoft Elevate Educator Expert 2026-2027" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" /><img src="./assets/about-light.svg" alt="EDUCATOR: 중학교(Middle School)에서 학생들을 가르치고 있습니다. 교육과 기술이 만나는 지점에 대해 이야기 나누는 것을 좋아합니다. DEVELOPER: TypeScript · Python · JavaScript 등을 배우며 교육적 활용 방안을 연구합니다. 에듀테크(EdTech) 도구로 수업을 개선하는 데 관심이 많습니다. INSTRUCTOR: 교사를 위한 AI 교육과 바이브코딩 연수를 진행합니다. 수업과 학교 업무에 바로 쓰는 실전 강의와 자료를 나눕니다. GEG 의정부 Leader · Google for Education Certified Innovator · Trainer · Microsoft Elevate Educator Expert 2026-2027" width="100%" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-vibe-dark.svg" />
-  <img src="./assets/title-vibe-light.svg" alt="02 VIBE CODING STACK · 바이브 코딩 도구" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-vibe-dark.svg" /><img src="./assets/title-vibe-light.svg" alt="02 VIBE CODING STACK · 바이브 코딩 도구" width="100%" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/vibe-dark.svg" />
-  <img src="./assets/vibe-light.svg" alt="Vibe coding stack: Gemini · GPT · Claude · Grok · Muse" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/vibe-dark.svg" /><img src="./assets/vibe-light.svg" alt="Vibe coding stack: Gemini · GPT · Claude · Grok · Muse" width="100%" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg" />
-  <img src="./assets/title-stack-light.svg" alt="03 TECH STACK · 기술 스택" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg" /><img src="./assets/title-stack-light.svg" alt="03 TECH STACK · 기술 스택" width="100%" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" alt="Languages: TypeScript, Python, JavaScript, HTML5, CSS3 · Platforms: Google Apps Script, Streamlit, Firebase · Tools: Git, VS Code, Canva" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" /><img src="./assets/stack-light.svg" alt="Languages: TypeScript, Python, JavaScript, HTML5, CSS3 · Platforms: Google Apps Script, Streamlit, Firebase · Tools: Git, VS Code, Canva" width="100%" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg" />
-  <img src="./assets/title-projects-light.svg" alt="04 FEATURED PROJECTS · 대표 프로젝트" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg" /><img src="./assets/title-projects-light.svg" alt="04 FEATURED PROJECTS · 대표 프로젝트" width="100%" /></picture>
 
 <p>
   <a href="https://github.com/techkwon/pdf2pptx"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg" /><img src="./assets/project-1-light.svg" alt="pdf2pptx" width="49%" /></picture></a>
@@ -54,33 +33,18 @@
   <a href="https://github.com/techkwon/Class-SNA2"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg" /><img src="./assets/project-4-light.svg" alt="Class-SNA2" width="49%" /></picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-activity-dark.svg" />
-  <img src="./assets/title-activity-light.svg" alt="05 GITHUB ACTIVITY · 깃허브 활동" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-activity-dark.svg" /><img src="./assets/title-activity-light.svg" alt="05 GITHUB ACTIVITY · 깃허브 활동" width="100%" /></picture>
 
 <p>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-xi-gray-48.vercel.app/api?username=techkwon&show_icons=true&hide_border=false&border_radius=14&bg_color=161B22&border_color=30363D&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9&ring_color=A78BFA&cache_seconds=1800" />
-    <img src="https://github-readme-stats-xi-gray-48.vercel.app/api?username=techkwon&show_icons=true&hide_border=false&border_radius=14&bg_color=FFFFFF&border_color=D0D7DE&title_color=7C5CFF&icon_color=0EA5E9&text_color=3D444D&ring_color=7C5CFF&cache_seconds=1800" alt="techkwon's Github Stats" height="180" />
-  </picture></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-xi-gray-48.vercel.app/api/top-langs/?username=techkwon&layout=compact&langs_count=6&hide_border=false&border_radius=14&bg_color=161B22&border_color=30363D&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9&ring_color=A78BFA&cache_seconds=1800" />
-    <img src="https://github-readme-stats-xi-gray-48.vercel.app/api/top-langs/?username=techkwon&layout=compact&langs_count=6&hide_border=false&border_radius=14&bg_color=FFFFFF&border_color=D0D7DE&title_color=7C5CFF&icon_color=0EA5E9&text_color=3D444D&ring_color=7C5CFF&cache_seconds=1800" alt="Top Languages" height="180" />
-  </picture></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-xi-gray-48.vercel.app/api?username=techkwon&show_icons=true&hide_border=false&border_radius=14&bg_color=161B22&border_color=30363D&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9&ring_color=A78BFA&cache_seconds=1800" /><img src="https://github-readme-stats-xi-gray-48.vercel.app/api?username=techkwon&show_icons=true&hide_border=false&border_radius=14&bg_color=FFFFFF&border_color=D0D7DE&title_color=7C5CFF&icon_color=0EA5E9&text_color=3D444D&ring_color=7C5CFF&cache_seconds=1800" alt="techkwon's Github Stats" height="180" /></picture></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-xi-gray-48.vercel.app/api/top-langs/?username=techkwon&layout=compact&langs_count=6&hide_border=false&border_radius=14&bg_color=161B22&border_color=30363D&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9&ring_color=A78BFA&cache_seconds=1800" /><img src="https://github-readme-stats-xi-gray-48.vercel.app/api/top-langs/?username=techkwon&layout=compact&langs_count=6&hide_border=false&border_radius=14&bg_color=FFFFFF&border_color=D0D7DE&title_color=7C5CFF&icon_color=0EA5E9&text_color=3D444D&ring_color=7C5CFF&cache_seconds=1800" alt="Top Languages" height="180" /></picture></a>
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=techkwon&hide_border=false&border_radius=14&background=161B22&border=30363D&stroke=30363D&ring=A78BFA&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A78BFA&sideLabels=8B949E&dates=6E7681" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=techkwon&hide_border=false&border_radius=14&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=7C5CFF&fire=0EA5E9&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=7C5CFF&sideLabels=656D76&dates=8C959F" alt="GitHub Streak" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=techkwon&hide_border=false&border_radius=14&background=161B22&border=30363D&stroke=30363D&ring=A78BFA&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A78BFA&sideLabels=8B949E&dates=6E7681" /><img src="https://github-readme-streak-stats.herokuapp.com/?user=techkwon&hide_border=false&border_radius=14&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=7C5CFF&fire=0EA5E9&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=7C5CFF&sideLabels=656D76&dates=8C959F" alt="GitHub Streak" /></picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-certs-dark.svg" />
-  <img src="./assets/title-certs-light.svg" alt="06 CERTIFICATIONS · 자격·인증" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-certs-dark.svg" /><img src="./assets/title-certs-light.svg" alt="06 CERTIFICATIONS · 자격·인증" width="100%" /></picture>
 
 <sub>발급 기관별 정리 · 각 뱃지를 누르면 인증 페이지로 이동합니다</sub>
 
@@ -109,10 +73,7 @@
 </table>
 <!--END_SECTION:badges-->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-contact-dark.svg" />
-  <img src="./assets/title-contact-light.svg" alt="07 CONTACT · 연락처" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-contact-dark.svg" /><img src="./assets/title-contact-light.svg" alt="07 CONTACT · 연락처" width="100%" /></picture>
 
 <sub>▶ YouTube 테크권 — <b>누구나 쉽게, 인공지능 민주화</b></sub>
 
@@ -126,9 +87,6 @@
   <a href="https://x.com/TechKwon9"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" /><img src="./assets/btn-x-light.svg" alt="X" height="36" /></picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <img src="./assets/footer-light.svg" alt="while (alive) {{ learn(); teach(); build(); }}" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img src="./assets/footer-light.svg" alt="while (alive) { learn(); teach(); build(); }" width="100%" /></picture>
 
 </div>

@@ -7,7 +7,6 @@
 
 </style>
 <rect x=".5" y=".5" width="247" height="67" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
-<rect x="1" y="14" width="2.5" height="40" rx="1.25" fill="url(#g)"/>
 <rect x="16" y="14" width="40" height="40" rx="10" fill="#7C5CFF" fill-opacity=".10"/>
 <ellipse cx="36" cy="34" rx="12" ry="5" fill="none" stroke="#1F2328" stroke-width="2" transform="rotate(0 36 34)"/><ellipse cx="36" cy="34" rx="12" ry="5" fill="none" stroke="#1F2328" stroke-width="2" transform="rotate(60 36 34)"/><ellipse cx="36" cy="34" rx="12" ry="5" fill="none" stroke="#1F2328" stroke-width="2" transform="rotate(120 36 34)"/>
 <text class="s" x="68" y="31" font-size="15" font-weight="800" letter-spacing="-.2" fill="#1F2328">OpenAI</text>

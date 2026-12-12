@@ -7,7 +7,6 @@
 
 </style>
 <rect x=".5" y=".5" width="247" height="67" rx="12" fill="#161B22" stroke="#30363D"/>
-<rect x="1" y="14" width="2.5" height="40" rx="1.25" fill="url(#g)"/>
 <rect x="16" y="14" width="40" height="40" rx="10" fill="#A78BFA" fill-opacity=".14"/>
 <rect x="24" y="22" width="11" height="11" rx="1.5" fill="#E6EDF3" fill-opacity="1"/><rect x="37" y="22" width="11" height="11" rx="1.5" fill="#E6EDF3" fill-opacity="0.7"/><rect x="24" y="35" width="11" height="11" rx="1.5" fill="#E6EDF3" fill-opacity="0.7"/><rect x="37" y="35" width="11" height="11" rx="1.5" fill="#E6EDF3" fill-opacity="0.45"/>
 <text class="s" x="68" y="31" font-size="15" font-weight="800" letter-spacing="-.2" fill="#E6EDF3">Microsoft</text>
