@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="repeat">
+      <stop offset="0" stop-color="#FF6B9D"/><stop offset="0.25" stop-color="#c084fc"/><stop offset="0.5" stop-color="#79dafa"/><stop offset="0.75" stop-color="#a9fef7"/><stop offset="1" stop-color="#FF6B9D"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-2 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#FF6B9D" flood-opacity="0.25"/></filter>
+  </defs>
+  <style>
+    text{font-family:'Fira Code','JetBrains Mono',Consolas,'D2Coding',monospace;font-size:17px}
+    .ln{opacity:0;animation:show .25s ease-out forwards}
+    @keyframes show{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+  <g filter="url(#shadow)">
+    <rect x="10" y="6" width="880" height="430" rx="14" fill="#0d1117"/>
+    <rect x="10" y="6" width="880" height="430" rx="14" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  </g>
+  <path d="M10 46 V20 a14 14 0 0 1 14 -14 H876 a14 14 0 0 1 14 14 V46 Z" fill="#161b22"/>
+  <circle cx="36" cy="26" r="7" fill="#ff5f56"/><circle cx="58" cy="26" r="7" fill="#ffbd2e"/><circle cx="80" cy="26" r="7" fill="#27c93f"/>
+  <text x="450.0" y="31" text-anchor="middle" fill="#8b949e" style="font-size:14px">techkwon@classroom: ~ — zsh</text>
+  <g>
+    <g class="ln" style="animation-delay:0.60s"><text x="28" y="78"><tspan fill="#7ee787">techkwon@classroom</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#79dafa">~</tspan><tspan fill="#c9d1d9">$ </tspan></text></g>
+    <clipPath id="c0"><rect x="252" y="58" height="28" width="0"><animate attributeName="width" from="0" to="73" begin="0.90s" dur="0.50s" fill="freeze" calcMode="discrete" values="0;10;20;31;41;51;61;71"/></rect></clipPath>
+    <text x="252" y="78" fill="#ffffff" clip-path="url(#c0)">whoami</text>
+    <g class="ln" style="animation-delay:1.75s"><text x="28" y="104" xml:space="preserve"><tspan fill="#a9fef7">TechKwon (테크권) · 코딩하는 중등 교사</tspan></text></g>
+    <g class="ln" style="animation-delay:1.93s"><text x="28" y="130"><tspan fill="#7ee787">techkwon@classroom</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#79dafa">~</tspan><tspan fill="#c9d1d9">$ </tspan></text></g>
+    <clipPath id="c2"><rect x="252" y="110" height="28" width="0"><animate attributeName="width" from="0" to="175" begin="2.23s" dur="0.96s" fill="freeze" calcMode="discrete" values="0;10;20;31;41;51;61;71;82;92;102;112;122;133;143;153;163;173"/></rect></clipPath>
+    <text x="252" y="130" fill="#ffffff" clip-path="url(#c2)">cat profile.json</text>
+    <g class="ln" style="animation-delay:3.54s"><text x="28" y="156" xml:space="preserve"><tspan fill="#c9d1d9">{</tspan></text></g>
+    <g class="ln" style="animation-delay:3.72s"><text x="28" y="182" xml:space="preserve"><tspan fill="#c9d1d9">  </tspan><tspan fill="#79dafa">"role"</tspan><tspan fill="#c9d1d9">: [</tspan><tspan fill="#FFD580">"Teacher"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#FFD580">"EdTech Developer"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#FFD580">"AI Instructor"</tspan><tspan fill="#c9d1d9">],</tspan></text></g>
+    <g class="ln" style="animation-delay:3.90s"><text x="28" y="208" xml:space="preserve"><tspan fill="#c9d1d9">  </tspan><tspan fill="#79dafa">"community"</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#FFD580">"GEG 의정부 Leader"</tspan><tspan fill="#c9d1d9">,</tspan></text></g>
+    <g class="ln" style="animation-delay:4.08s"><text x="28" y="234" xml:space="preserve"><tspan fill="#c9d1d9">  </tspan><tspan fill="#79dafa">"certified"</tspan><tspan fill="#c9d1d9">: [</tspan><tspan fill="#FFD580">"Google Innovator"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#FFD580">"Google Trainer"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#FFD580">"MS Elevate Expert"</tspan><tspan fill="#c9d1d9">],</tspan></text></g>
+    <g class="ln" style="animation-delay:4.26s"><text x="28" y="260" xml:space="preserve"><tspan fill="#c9d1d9">  </tspan><tspan fill="#79dafa">"stack"</tspan><tspan fill="#c9d1d9">: [</tspan><tspan fill="#FFD580">"TypeScript"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#FFD580">"Python"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#FFD580">"Apps Script"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#FFD580">"Gemini"</tspan><tspan fill="#c9d1d9">],</tspan></text></g>
+    <g class="ln" style="animation-delay:4.44s"><text x="28" y="286" xml:space="preserve"><tspan fill="#c9d1d9">  </tspan><tspan fill="#79dafa">"mission"</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#FFD580">"교육과 기술의 연결고리를 만들어갑니다."</tspan></text></g>
+    <g class="ln" style="animation-delay:4.62s"><text x="28" y="312" xml:space="preserve"><tspan fill="#c9d1d9">}</tspan></text></g>
+    <g class="ln" style="animation-delay:4.80s"><text x="28" y="338"><tspan fill="#7ee787">techkwon@classroom</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#79dafa">~</tspan><tspan fill="#c9d1d9">$ </tspan></text></g>
+    <clipPath id="c10"><rect x="252" y="318" height="28" width="0"><animate attributeName="width" from="0" to="369" begin="5.10s" dur="2.10s" fill="freeze" calcMode="discrete" values="0;10;20;31;41;51;61;71;82;92;102;112;122;133;143;153;163;173;184;194;204;214;224;235;245;255;265;275;286;296;306;316;326;337;347;357;367"/></rect></clipPath>
+    <text x="252" y="338" fill="#ffffff" clip-path="url(#c10)">git push origin future-of-education</text>
+    <g class="ln" style="animation-delay:7.55s"><text x="28" y="364" xml:space="preserve"><tspan fill="#7ee787">✔ </tspan><tspan fill="#c9d1d9">Deployed to every classroom 🚀</tspan></text></g>
+    <g class="ln" style="animation-delay:7.73s"><text x="28" y="390"><tspan fill="#7ee787">techkwon@classroom</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#79dafa">~</tspan><tspan fill="#c9d1d9">$ </tspan></text><rect class="cur" x="252" y="374" width="10" height="20" fill="#a9fef7"/></g>
+  </g>
+</svg>

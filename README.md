@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=230&section=header&text=TechKwon&fontSize=80&fontColor=ffffff&fontAlign=50&fontAlignY=36&desc=%EA%B5%90%EC%82%AC%EB%93%A4%EC%9D%98%20AI%20%EB%AC%B8%EC%A0%9C%EB%A5%BC%20%ED%95%B4%EA%B2%B0%ED%95%98%EB%8A%94%20%ED%85%8C%ED%81%AC%EA%B6%8C&descSize=20&descAlignY=58&animation=twinkling" alt="header" width="100%" />
+<img src="./assets/hero.svg" alt="TechKwon - 교사들의 AI 문제를 해결하는 테크권" width="100%" />
 
 <h1>✨ 안녕하세요! 👋 코딩하는 교사, TechKwon입니다. ✨</h1>
 
@@ -18,7 +18,9 @@
   배운 것을 교육 현장에 적용하기 위해 끊임없이 고민하는 교사입니다. 💕
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" />
+<img src="./assets/terminal.svg" alt="$ whoami → TechKwon (테크권) · 코딩하는 중등 교사" width="760" />
+
+<img src="./assets/divider.svg" alt="" width="80%" />
 
 </div>
 
@@ -73,7 +75,7 @@
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="700" />
+<img src="./assets/divider.svg" alt="" width="80%" />
 
 ## 📌 Featured Projects
 
@@ -101,7 +103,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=techkwon&theme=tokyonight&hide_border=true&background=1a1b27&ring=FF6B9D&fire=FF6B9D&currStreakLabel=a9fef7" alt="GitHub Streak" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="500" />
+<img src="./assets/divider.svg" alt="" width="80%" />
 
 ## 🏅 Certifications & Badges
 
@@ -150,6 +152,6 @@
     </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=120&section=footer&animation=twinkling" width="100%" />
+<img src="./assets/footer.svg" alt="footer" width="100%" />
 
 </div>

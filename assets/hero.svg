@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#151a2e"/>
+      <stop offset="1" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="titleSpread" x1="0" y1="0" x2="2" y2="0" gradientUnits="objectBoundingBox" spreadMethod="repeat">
+      <stop offset="0" stop-color="#FF6B9D"/>
+      <stop offset="0.25" stop-color="#c084fc"/>
+      <stop offset="0.5" stop-color="#79dafa"/>
+      <stop offset="0.75" stop-color="#a9fef7"/>
+      <stop offset="1" stop-color="#FF6B9D"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-2 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#79dafa" stroke-opacity="0.07" stroke-width="1"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 40" dur="4s" repeatCount="indefinite"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="380" rx="22"/></clipPath>
+    <clipPath id="typeClip"><rect x="0" y="0" height="40" width="0">
+      <animate attributeName="width" values="0;0;640;640;0" keyTimes="0;0.1;0.5;0.9;1" dur="9s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:'Fira Code','JetBrains Mono',Consolas,'D2Coding',monospace}
+    .sans{font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
+    .tok{fill:#a9fef7;opacity:0;animation:float 9s linear infinite}
+    @keyframes float{0%{opacity:0;transform:translateY(40px)}15%{opacity:.55}85%{opacity:.35}100%{opacity:0;transform:translateY(-120px)}}
+    .fade{opacity:0;animation:fadeUp 1.2s ease-out forwards}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .scan{animation:scan 5s linear infinite}
+    @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(420px)}}
+    .ring{transform-origin:1040px 190px;animation:spin 18s linear infinite}
+    .ring2{transform-origin:1040px 190px;animation:spin 12s linear infinite reverse}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .pulse{transform-origin:1040px 190px;animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.08);opacity:1}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <g filter="url(#blur)" opacity="0.55">
+      <circle cx="200" cy="120" r="140" fill="#FF6B9D"><animate attributeName="cx" values="200;420;200" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="120;260;120" dur="10s" repeatCount="indefinite"/></circle>
+      <circle cx="900" cy="260" r="160" fill="#79dafa"><animate attributeName="cx" values="900;700;900" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="260;110;260" dur="11s" repeatCount="indefinite"/></circle>
+      <circle cx="600" cy="60" r="110" fill="#c084fc"><animate attributeName="cx" values="600;520;760;600" dur="16s" repeatCount="indefinite"/></circle>
+    </g>
+    <rect class="scan" x="0" y="0" width="1200" height="2" fill="#a9fef7" opacity="0.12"/>
+
+    <g class="mono" font-size="16">
+      <text class="tok" x="70"  y="330" style="animation-delay:0s">&lt;/&gt;</text>
+      <text class="tok" x="160" y="350" style="animation-delay:1.5s">const ai = true;</text>
+      <text class="tok" x="330" y="345" style="animation-delay:3s">{ }</text>
+      <text class="tok" x="420" y="360" style="animation-delay:4.2s">git push</text>
+      <text class="tok" x="560" y="350" style="animation-delay:.8s">=&gt;</text>
+      <text class="tok" x="640" y="365" style="animation-delay:2.4s">import gemini</text>
+      <text class="tok" x="790" y="350" style="animation-delay:5.5s">print("hello, class")</text>
+      <text class="tok" x="40"  y="220" style="animation-delay:6.3s">npm run dev</text>
+      <text class="tok" x="500" y="300" style="animation-delay:7s">#vibecoding</text>
+      <text class="tok" x="300" y="250" style="animation-delay:3.6s">01101</text>
+    </g>
+
+    <!-- orbit on the right -->
+    <g opacity="0.95">
+      <circle class="ring" cx="1040" cy="190" r="92" fill="none" stroke="#FF6B9D" stroke-width="2" stroke-dasharray="10 14" stroke-opacity=".8"/>
+      <circle class="ring2" cx="1040" cy="190" r="70" fill="none" stroke="#79dafa" stroke-width="2" stroke-dasharray="4 10" stroke-opacity=".8"/>
+      <g class="ring2"><circle cx="1110" cy="190" r="6" fill="#79dafa" filter="url(#glow)"/></g>
+      <g class="ring"><circle cx="1040" cy="98" r="7" fill="#FF6B9D" filter="url(#glow)"/></g>
+      <g class="pulse">
+        <circle cx="1040" cy="190" r="48" fill="#1a1b27" stroke="url(#titleSpread)" stroke-width="3"/>
+        <text x="1040" y="203" text-anchor="middle" class="mono" font-size="36" font-weight="700" fill="url(#titleSpread)">&lt;/&gt;</text>
+      </g>
+    </g>
+
+    <!-- main text -->
+    <g transform="translate(80 0)">
+      <text class="mono fade" x="0" y="92" font-size="20" fill="#79dafa" style="animation-delay:.2s">// Hello, World! 👋</text>
+      <text class="mono fade" x="0" y="178" font-size="92" font-weight="800" fill="url(#titleSpread)" filter="url(#glow)" style="animation-delay:.5s" letter-spacing="2">TechKwon</text>
+      <text class="sans fade" x="4" y="228" font-size="28" font-weight="700" fill="#ffffff" style="animation-delay:1s">교사들의 AI 문제를 해결하는 테크권</text>
+      <g transform="translate(4 252)">
+        <g clip-path="url(#typeClip)">
+          <text class="mono" x="0" y="28" font-size="21" fill="#FF6B9D">&gt; Teacher · EdTech Developer · AI Instructor</text>
+        </g>
+        <rect class="cursor" x="0" y="10" width="11" height="22" fill="#a9fef7">
+          <animate attributeName="x" values="0;0;640;640;0" keyTimes="0;0.1;0.5;0.9;1" dur="9s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+    <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="url(#titleSpread)" stroke-width="2" stroke-opacity=".7"/>
+  </g>
+</svg>
