@@ -15,7 +15,7 @@
 <circle class="ring" cx="81.6" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:0.0s"/>
 <path d="M81.6,49 C83.6,60 85.6,62 96.6,64 C85.6,66 83.6,68 81.6,79 C79.6,68 77.6,66 66.6,64 C77.6,62 79.6,60 81.6,49Z" fill="url(#gd)"/>
 <text class="s" x="81.6" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#E6EDF3">Gemini</text>
-<text class="m" x="81.6" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">AI · 01</text>
+<text class="m" x="81.6" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">VIBE · 01</text>
 <rect x="63.6" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
 </g><g class="up" style="animation-delay:0.19s">
 <rect x="179.7" y=".5" width="162.2" height="195" rx="16" fill="#161B22" stroke="#30363D"/>
@@ -24,7 +24,7 @@
 <circle class="ring" cx="260.8" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-1.3s"/>
 <polygon points="260.8,50.0 272.9,57.0 272.9,71.0 260.8,78.0 248.7,71.0 248.7,57.0" fill="none" stroke="url(#gd)" stroke-width="2" stroke-linejoin="round"/><circle cx="260.8" cy="64" r="4.5" fill="url(#gd)"/>
 <text class="s" x="260.8" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#E6EDF3">GPT</text>
-<text class="m" x="260.8" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">AI · 02</text>
+<text class="m" x="260.8" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">VIBE · 02</text>
 <rect x="242.8" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
 </g><g class="up" style="animation-delay:0.28s">
 <rect x="358.9" y=".5" width="162.2" height="195" rx="16" fill="#161B22" stroke="#30363D"/>
@@ -33,7 +33,7 @@
 <circle class="ring" cx="440.0" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-2.6s"/>
 <g stroke="url(#gd)" stroke-width="2.2" stroke-linecap="round"><line x1="445.0" y1="64.0" x2="455.0" y2="64.0"/><line x1="444.3" y1="66.5" x2="453.0" y2="71.5"/><line x1="442.5" y1="68.3" x2="447.5" y2="77.0"/><line x1="440.0" y1="69.0" x2="440.0" y2="79.0"/><line x1="437.5" y1="68.3" x2="432.5" y2="77.0"/><line x1="435.7" y1="66.5" x2="427.0" y2="71.5"/><line x1="435.0" y1="64.0" x2="425.0" y2="64.0"/><line x1="435.7" y1="61.5" x2="427.0" y2="56.5"/><line x1="437.5" y1="59.7" x2="432.5" y2="51.0"/><line x1="440.0" y1="59.0" x2="440.0" y2="49.0"/><line x1="442.5" y1="59.7" x2="447.5" y2="51.0"/><line x1="444.3" y1="61.5" x2="453.0" y2="56.5"/></g>
 <text class="s" x="440.0" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#E6EDF3">Claude</text>
-<text class="m" x="440.0" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">AI · 03</text>
+<text class="m" x="440.0" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">VIBE · 03</text>
 <rect x="422.0" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
 </g><g class="up" style="animation-delay:0.37s">
 <rect x="538.1" y=".5" width="162.2" height="195" rx="16" fill="#161B22" stroke="#30363D"/>
@@ -42,7 +42,7 @@
 <circle class="ring" cx="619.2" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-3.9s"/>
 <circle cx="619.2" cy="64" r="12" fill="none" stroke="url(#gd)" stroke-width="2"/><line x1="605.2" y1="78" x2="633.2" y2="50" stroke="url(#gd)" stroke-width="2.2" stroke-linecap="round"/>
 <text class="s" x="619.2" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#E6EDF3">Grok</text>
-<text class="m" x="619.2" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">AI · 04</text>
+<text class="m" x="619.2" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">VIBE · 04</text>
 <rect x="601.2" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
 </g><g class="up" style="animation-delay:0.46s">
 <rect x="717.3" y=".5" width="162.2" height="195" rx="16" fill="#161B22" stroke="#30363D"/>
@@ -51,7 +51,7 @@
 <circle class="ring" cx="798.4" cy="64" r="30" fill="none" stroke="url(#gd)" stroke-width="1.2" stroke-dasharray="4 5" style="animation-delay:-5.2s"/>
 <path d="M783.4,64 q3.75,-11 7.5,0 t7.5,0 t7.5,0 t7.5,0" fill="none" stroke="url(#gd)" stroke-width="2.2" stroke-linecap="round"/><circle cx="798.4" cy="64" r="15" fill="none" stroke="url(#gd)" stroke-opacity=".35" stroke-width="1.2"/>
 <text class="s" x="798.4" y="128" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#E6EDF3">Muse</text>
-<text class="m" x="798.4" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">AI · 05</text>
+<text class="m" x="798.4" y="152" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#6E7681">VIBE · 05</text>
 <rect x="780.4" y="170" width="36" height="3" rx="1.5" fill="url(#g)" fill-opacity=".8"/>
 </g>
 </svg>

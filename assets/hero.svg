@@ -105,7 +105,7 @@
   <!-- copy -->
   <g class="up" style="animation-delay:.05s">
     <circle cx="60" cy="86" r="4" fill="url(#gv)"/>
-    <text class="m" x="74" y="90" font-size="11.5" letter-spacing="2.2" fill="#8B949E">TEACHER · CODE ENTHUSIAST · AI INSTRUCTOR</text>
+    <text class="m" x="74" y="90" font-size="11.5" letter-spacing="2.2" fill="#8B949E">TEACHER · VIBE CODER · AI INSTRUCTOR</text>
   </g>
   <g class="reveal">
     <text class="s" x="52" y="192" font-size="98" font-weight="800" letter-spacing="-3.5" fill="url(#name)">TechKwon</text>
