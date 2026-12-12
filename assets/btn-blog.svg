@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="170" height="56" viewBox="0 0 170 56">
-<style>.sh{animation:sh 3.5s ease-in-out infinite;animation-delay:0.70s}@keyframes sh{0%{transform:translateX(-190px)}50%,100%{transform:translateX(190px)}}
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="56" viewBox="0 0 150 56">
+<style>.sh{animation:sh 3.5s ease-in-out infinite;animation-delay:0.70s}@keyframes sh{0%{transform:translateX(-170px)}50%,100%{transform:translateX(170px)}}
 .gw{animation:gw 2.4s ease-in-out infinite alternate;animation-delay:0.6s}@keyframes gw{from{stroke-opacity:.35}to{stroke-opacity:1}}</style>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2140"/><stop offset="1" stop-color="#0d1020"/></linearGradient>
 <linearGradient id="s" x1="0" x2="1"><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="c"><rect x="1" y="1" width="168" height="54" rx="27"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="170" height="56" fill="url(#bg)"/><rect x="18" y="16" width="24" height="24" rx="6" fill="#03C75A"/><path d="M24 34 v-12 l12 12 v-12" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>
+<clipPath id="c"><rect x="1" y="1" width="148" height="54" rx="27"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="150" height="56" fill="url(#bg)"/><rect x="18" y="16" width="24" height="24" rx="6" fill="#03C75A"/><path d="M24 34 v-12 l12 12 v-12" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>
 <text x="52" y="34" font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">Naver Blog</text>
-<rect width="170" height="56" fill="url(#s)" class="sh"/></g>
-<rect x="1.5" y="1.5" width="167" height="53" rx="26.5" fill="none" stroke="#03C75A" stroke-width="2" class="gw"/></svg>
+<rect width="150" height="56" fill="url(#s)" class="sh"/></g>
+<rect x="1.5" y="1.5" width="147" height="53" rx="26.5" fill="none" stroke="#03C75A" stroke-width="2" class="gw"/></svg>

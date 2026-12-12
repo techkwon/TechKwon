@@ -6,7 +6,7 @@
 
 <p>학생들에게 더 나은 배움을 제공하기 위해 기술을 탐구하고,<br />배운 것을 교육 현장에 적용하기 위해 끊임없이 고민하는 교사입니다. 💕</p>
 
-<img src="https://komarev.com/ghpvc/?username=techkwon&label=Profile%20Views&color=FF6B9D&style=flat-square" alt="Profile Views" />
+<p><img src="https://komarev.com/ghpvc/?username=techkwon&label=Profile%20Views&color=FF6B9D&style=flat-square" alt="Profile Views" /></p>
 
 <img src="./assets/terminal.svg" alt="$ whoami → TechKwon (테크권) · 코딩하는 중등 교사" width="760" />
 
@@ -100,13 +100,13 @@
 </picture>
 
 <p>
-  <a href="https://techkwon.kr"><img src="./assets/btn-website.svg" alt="Website" height="48" /></a>
-  <a href="https://www.youtube.com/@TechKwon"><img src="./assets/btn-youtube.svg" alt="YouTube" height="48" /></a>
-  <a href="https://blog.naver.com/tech_kwon"><img src="./assets/btn-blog.svg" alt="Naver Blog" height="48" /></a>
-  <a href="https://www.instagram.com/techkwon/"><img src="./assets/btn-instagram.svg" alt="Instagram" height="48" /></a>
-  <a href="https://www.threads.com/@techkwon"><img src="./assets/btn-threads.svg" alt="Threads" height="48" /></a>
-  <a href="https://www.facebook.com/techkwon"><img src="./assets/btn-facebook.svg" alt="Facebook" height="48" /></a>
-  <a href="https://x.com/TechKwon9"><img src="./assets/btn-x.svg" alt="X" height="48" /></a>
+  <a href="https://techkwon.kr"><img src="./assets/btn-website.svg" alt="Website" height="40" /></a>
+  <a href="https://www.youtube.com/@TechKwon"><img src="./assets/btn-youtube.svg" alt="YouTube" height="40" /></a>
+  <a href="https://blog.naver.com/tech_kwon"><img src="./assets/btn-blog.svg" alt="Naver Blog" height="40" /></a>
+  <a href="https://www.instagram.com/techkwon/"><img src="./assets/btn-instagram.svg" alt="Instagram" height="40" /></a>
+  <a href="https://www.threads.com/@techkwon"><img src="./assets/btn-threads.svg" alt="Threads" height="40" /></a>
+  <a href="https://www.facebook.com/techkwon"><img src="./assets/btn-facebook.svg" alt="Facebook" height="40" /></a>
+  <a href="https://x.com/TechKwon9"><img src="./assets/btn-x.svg" alt="X" height="40" /></a>
 </p>
 
 <img src="./assets/footer.svg" alt="footer" width="100%" />
