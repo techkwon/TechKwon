@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="216" height="72" viewBox="0 0 216 72" role="img" aria-label="Google Cloud">
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="72" viewBox="0 0 236 72" role="img" aria-label="Google Cloud">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
 <style>.s{font-family:'Pretendard','Inter','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="215" height="71" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x=".5" y=".5" width="235" height="71" rx="14" fill="#161B22" stroke="#30363D"/>
 <rect x="14" y="16" width="40" height="40" rx="10" fill="#A78BFA" fill-opacity=".14"/>
 <path d="M27 44h14.5a6 6 0 0 0 .6-12 8 8 0 0 0-15.3 2.2A5 5 0 0 0 27 44Z" fill="none" stroke="#E6EDF3" stroke-width="2.4" stroke-linejoin="round"/>
 <text class="s" x="66" y="33" font-size="14.5" font-weight="800" letter-spacing="-.2" fill="#E6EDF3">Google Cloud</text>
