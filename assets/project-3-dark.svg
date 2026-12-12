@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="204" viewBox="0 0 440 204" role="img" aria-label="school-report-with-solar">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="214" viewBox="0 0 440 214" role="img" aria-label="school-report-with-solar">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
 <clipPath id="cc"><rect x="0" width="432" height="204" rx="16"/></clipPath>
 <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".18"/><stop offset=".6" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
@@ -7,10 +7,11 @@
 <g clip-path="url(#cc)"><rect x="0" width="432" height="204" fill="#161B22"/><rect x="0" width="432" height="204" fill="url(#glow)"/></g>
 <rect x="0.5" y=".5" width="431" height="203" rx="15.5" fill="none" stroke="#30363D"/>
 <text class="m" x="28" y="44" font-size="13" letter-spacing="1.4" font-weight="700" fill="#A6AEB8">TEACHER TOOL</text>
+<rect x="392.5" y="30.5" width="23" height="23" rx="6" fill="none" stroke="#30363D"/>
+<path d="M400.5 45.5 L407.5 38.5 M402 38.5 H407.5 V44" fill="none" stroke="url(#g)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="s" x="27" y="92" font-size="26" font-weight="800" letter-spacing="-.6" fill="#E6EDF3">school-report-with-solar</text>
 <text class="s" x="28" y="124" font-size="16" fill="#A6AEB8">Solar LLM으로 쓰는 생활기록부 문구</text>
 <line x1="28" y1="150.5" x2="404" y2="150.5" stroke="#30363D"/>
 <circle cx="33" cy="174" r="5" fill="#3178C6"/>
 <text class="s" x="46" y="179" font-size="15" font-weight="500" fill="#A6AEB8">TypeScript  ·  Solar LLM</text>
-<text class="s" x="404" y="179" text-anchor="end" font-size="15" font-weight="700" fill="url(#g)">View repository →</text>
 </svg>
